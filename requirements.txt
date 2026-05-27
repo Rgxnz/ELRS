@@ -1,0 +1,20 @@
+# --- Core Application ---
+streamlit
+google-genai>=0.1.0
+requests
+pydantic
+PyGithub
+python-dotenv  # <--- NUEVO: Para leer el archivo .env
+
+# --- Data Processing ---
+pandas
+openpyxl
+pypdf
+python-docx
+beautifulsoup4
+Pillow
+
+# --- Backend API (ELRS Engine) ---
+fastapi
+uvicorn[standard]
+python-multipart # <--- IMPORTANTE: Necesario para subir archivos al backend
